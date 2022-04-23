@@ -1,0 +1,1 @@
+Adds are stored in text 100 and activated in main's SQ3::doit script. Contributions are welcome and can be added through pull requests or submitted [here](https://github.com/Doomlazer/SQ3-TUCR-EPP/issues/1).
