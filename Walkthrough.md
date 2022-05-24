@@ -1,4 +1,4 @@
-# Warning spoilers
+# WARNING: Spoilers
 
 ## Planet Ren
 
