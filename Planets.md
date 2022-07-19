@@ -1,5 +1,3 @@
-Planets info:
-
 ### sector 23: unfinished placeholder
 
 pendin
