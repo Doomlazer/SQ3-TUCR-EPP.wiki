@@ -7,3 +7,13 @@ If Roger uses the teleporter (and lives) his ship will be impounded. There are t
 1) Pay the 300 Buckazoid fine at the ticket booth.
 
 2) Give the booth alien the glowing gem. Currently this soft locks the game as you can't sell the gem at World O Wonders, but alternate ways of making money are planned.
+
+# Quark's Bar
+
+All purchases made at Quark's initially go on your bar tab. If Roger leaves without paying Quark will send a terminator after Roger. Right now it's the same one as the Jypco terminator, but hopefully this will change or be expanded. 
+
+The Time Disruptor can be purchased from Quark for 800 buckazoids or just run off with it and deal with the terminator. 
+
+The Time Disruptor will create an "instance" of Roger frozen in place at the moment of activation. If Roger dies while the PTD is activated he will reappear at at the activation location alive and well. This device will also used for puzzle solving down the road.
+
+If Roger gets too far away from the activation site (changes screens) the PTD effects will disappear. 
