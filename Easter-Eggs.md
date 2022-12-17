@@ -1,7 +1,7 @@
-Planet Ren
+## Planet Ren
 
 Using the teleportation gates 50 times (25 round trips) will accidentally teleport Roger, all too briefly, to a scene from LSL3. This egg can only be seen once per game.
 
-Quark's Bar
+## Quark's Bar
 
 If the player has traded the glowing gem to get the space ship out of impound on Red, then bets their last Buckazoid on Dabo, they will always win a jackpot (999 times the bet), which gives Roger plenty of money for world o wonder. Winning this way also shows a short cutscene that wouldn't normally be seen.
