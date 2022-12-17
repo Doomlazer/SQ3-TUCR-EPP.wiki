@@ -18,7 +18,13 @@ If Roger uses the teleporter (and lives) his ship will be impounded. There are t
 
 2) Give the booth alien the glowing gem. Currently this soft locks the game as you can't sell the gem at World O Wonders, but alternate ways of making money are planned.
 
-# Quark's Bar
+## Sector 70: Quark's Bar
+
+Description: 
+
+Before the events portrayed in Deep Space 9, Quark ran a bar in the Space Quest universe.  
+
+Info:
 
 All purchases made at Quark's initially go on your bar tab. If Roger leaves without paying Quark will send a terminator after Roger. Right now it's the same one as the Jypco terminator, but hopefully this will change or be expanded. 
 
@@ -29,9 +35,3 @@ The Time Disruptor will create an "instance" of Roger frozen in place at the mom
 If Roger gets too far away from the activation site (changes screens) the PTD effects will disappear. 
 
 Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an easter egg
-
-## Sector 70: Quark's Bar
-
-Description: 
-
-Before the events portrayed in Deep Space 9, Quark ran a bar in the Space Quest universe.  
