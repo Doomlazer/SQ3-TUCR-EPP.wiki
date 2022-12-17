@@ -1,6 +1,6 @@
 ## Scanner
 
-Obviously, the Aluminum Mallard navigational scanner has been altered to allow for new planets.
+Obviously, the Aluminum Mallard navigational scanner has been altered to allow for new planets. See [Planets](https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Planets) section for details.
 
 ## Monolith Burger Decoder Ring
 
