@@ -4,11 +4,11 @@ pending
 
 ## Sector 27: Planet Ren
 
-Description: 
+### Description: 
 
 Planet Ren's main attraction is billed as the Galaxy's Largest Kidney Stone. 
 
-Info (contains spoilers):
+### Info (contains spoilers):
 
 Planet Ren is home to an unscroupluous planet-side attraction known as Honest Stone. Roger may purchase a ticket to visit what's claimed to be "The Galaxy's Largest Kidney Stone" for 6 buckazoids. Using the teleporter without buying a ticket ends in death. If Roger buys a ticket, the teleporter can be used freely, even after leaving and returning to the planet. 
 
@@ -20,11 +20,11 @@ If Roger uses the teleporter (and lives) his ship will be impounded. There are t
 
 ## Sector 70: Quark's Bar
 
-Description: 
+### Description: 
 
 Before the events portrayed in Deep Space 9, Quark ran a bar in the Space Quest universe.  
 
-Info (contains spoilers):
+### Info (contains spoilers):
 
 All purchases made at Quark's initially go on your bar tab. If Roger leaves without paying Quark will send a terminator after Roger. Right now it's the same one as the Jypco terminator, but hopefully this will change or be expanded. 
 
