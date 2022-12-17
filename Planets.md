@@ -34,4 +34,4 @@ The Time Disruptor will create an "instance" of Roger frozen in place at the mom
 
 If Roger gets too far away from the activation site (changes screens) the PTD effects will disappear. 
 
-Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an easter egg
+Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an [easter egg](https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Easter-Eggs)
