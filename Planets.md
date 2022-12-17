@@ -1,14 +1,14 @@
-### sector 23: unfinished placeholder
+## sector 23: unfinished placeholder
 
-pendin
+pending
 
-### sector 27: Planet Ren
+## sector 27: Planet Ren
 
 Description: 
 
 Planet Ren's main attraction is billed as the Galaxy's Largest Kidney Stone. 
 
-### sector 70: Quark's Bar
+## sector 70: Quark's Bar
 
 Description: 
 
