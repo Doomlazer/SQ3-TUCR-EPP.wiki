@@ -16,7 +16,7 @@ If Roger uses the teleporter (and lives) his ship will be impounded. There are t
 
 1) Pay the 300 Buckazoid fine at the ticket booth.
 
-2) Give the booth alien the glowing gem. Currently this soft locks the game as you can't sell the gem at World O Wonders, but alternate ways of making money are planned.
+2) Give the booth alien the glowing gem. Normally this would soft lock the game as the player would be unable to get enough money to buy required items at World O Wonders, but there is an [easter egg](https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Easter-Eggs) that provides a solution to Rogers financial situation.
 
 ## Sector 70: Quark's Bar
 
