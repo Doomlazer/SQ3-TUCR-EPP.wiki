@@ -5,3 +5,7 @@ Using the teleportation gates 50 times (25 round trips) will accidentally telepo
 ## Quark's Bar
 
 If the player has traded the glowing gem to get the space ship out of impound on Ren, then bets their last Buckazoid on Dabo, they will always win a jackpot (999 times the bet), which gives Roger plenty of money for world o wonder. Winning this way also shows a short cutscene that wouldn't normally be seen.
+
+## Evil Ken
+
+Alternate ending dialog in the Sierra parking lot if Roger as more than 1,000 Buckazoids.
