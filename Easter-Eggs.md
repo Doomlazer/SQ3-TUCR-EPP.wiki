@@ -9,3 +9,7 @@ If the player has traded the glowing gem to get the space ship out of impound on
 ## Evil Ken
 
 Alternate ending dialog in the Sierra parking lot if Roger as more than 1,000 Buckazoids.
+
+## Artificial Intelligence
+
+Using the command TALK MINE to the mines will allow roger to pass through the mine field one time. Warning: This creates a dead end as the player can not return to the ship without dying.
