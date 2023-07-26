@@ -20,7 +20,7 @@ If Roger gets too far away from the activation site (changes screens) the PTD ef
 
 Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an easter egg.
 
-## Aquavelvetta
+# Aquavelvetta
 
 After landing the ship, the player should notice a large warning sign about mines. These mines are invisible and can only be seen by getting too close (and dying) or by purchasing the Mine-avoidance googles from Worlds o Wonder.
 
