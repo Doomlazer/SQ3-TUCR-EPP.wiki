@@ -22,4 +22,6 @@ Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo whee
 
 ## Aquavelvetta
 
-After landing the ship, the player should notice a large warning sign about mines. These mines are invisible and can only be seen by getting too close (and dying) or by purchasing the Mine-avoidance googles from Worlds o Wonder. After bypassing the mines the player encounters a gate at the front entrance with two pad which activate when walked over. In order to open the gate, Roger must use the Personal Time Disruptor (obtained from Quirk), activate it while on one pad, then walk to the other.
+After landing the ship, the player should notice a large warning sign about mines. These mines are invisible and can only be seen by getting too close (and dying) or by purchasing the Mine-avoidance googles from Worlds o Wonder.
+
+After bypassing the mines the player encounters a gate at the front entrance with two pad which activate when walked over. In order to open the gate, Roger must use the Personal Time Disruptor (obtained from Quirk), activate it while on one pad, then walk to the other.
