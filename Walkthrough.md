@@ -6,7 +6,7 @@ If Roger uses the teleporter (and lives) his ship will be impounded. There are t
 
 1) Pay the 300 Buckazoid fine at the ticket booth.
 
-2) Give the booth alien the glowing gem. Currently this soft locks the game as you can't sell the gem at World O Wonders, but alternate ways of making money are planned.
+2) Give the booth alien the glowing gem. This leaves Roger with very little money and he will likely need to gamble his way back into financial solvency.
 
 # Quark's Bar
 
@@ -18,4 +18,8 @@ The Time Disruptor will create an "instance" of Roger frozen in place at the mom
 
 If Roger gets too far away from the activation site (changes screens) the PTD effects will disappear. 
 
-Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an easter egg
+Roger can play Dabo in the left half of Quarks. The lights 1-16 on the dabo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an easter egg.
+
+## Aquavelvetta
+
+After landing the ship, the player should notice a large warning sign about mines. These mines are invisible and can only be seen by getting too close (and dying) or by purchasing the Mine-avoidance googles from Worlds o Wonder. After bypassing the mines the player encounters a gate at the front entrance with two pad which activate when walked over. In order to open the gate, Roger must use the Personal Time Disruptor (obtained from Quirk), activate it while on one pad, then walk to the other.
