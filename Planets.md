@@ -26,11 +26,11 @@ Quirk is a legally-distinct original character. Any resemblance to other charact
 
 ### Info (contains spoilers):
 
-All purchases made at Quirk's will initially go on your bar tab. If Roger leaves without paying Quirk will send a terminator after Roger. Right now it's the same one as the Jypco terminator, but hopefully this will change or be expanded. 
+All purchases made at Quirk's will initially go on your bar tab. If Roger leaves without paying Quirk will send his goons after Roger. This means he will be attacked in the aluminum mallard by short range fighter ships (like at the end of the regular game). This happens immediately upon leaving Quarks and will continue when taking off from other planets as well until the tab is paid off.
 
-The Time Disruptor can be purchased, by talking to Quirk, for 800 buckazoids; or just run off with it and deal with the terminator. 
+The player can talk to Quirk to ask about work. Quirk will tell Roger that an item of his was stolen and asks if Roger can retrieve from Aquavelvetta. The Time Disruptor can be purchased from Quirk for 800 buckazoids.
 
-The Time Disruptor will create an "instance" of Roger frozen in place at the moment of activation. If Roger dies while the PTD is activated he will reappear at at the activation location alive and well. This device will also used for puzzle solving down the road.
+The Time Disruptor will create an "instance" of Roger frozen in place at the moment of activation. If Roger dies while the PTD is activated he will reappear at at the activation location alive and well. This device is also needed to open the gate on Aquavelvetta.
 
 If Roger gets too far away from the activation site (changes screens) the PTD effects will disappear. 
 
