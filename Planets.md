@@ -16,8 +16,6 @@ There is a new arcade cabinet that can be played near the tourist attraction.
 
 ## Sector 70: Quirk's Bar
 
-### Description: 
-
 All purchases made at Quirk's will initially go on your bar tab. If Roger leaves without paying Quirk will send his goons after Roger. This means he will be attacked in the aluminum mallard by short range fighter ships (like at the end of the regular game). This happens immediately upon leaving Quarks and will continue when taking off from other planets as well until the tab is paid off.
 
 The player can talk to Quirk to ask about work. Quirk will tell Roger that an item of his was stolen and asks if Roger can retrieve from Aquavelvetta. The Time Disruptor can be purchased from Quirk for 800 buckazoids.
