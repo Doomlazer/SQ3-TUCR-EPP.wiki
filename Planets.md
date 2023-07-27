@@ -1,14 +1,8 @@
-## Sector 23: unfinished placeholder
+## Sector 23: Aquavelvetta
 
-pending
+Aquavelvetta is a privately owned planet. There is a structure surrounded by invisible mines. Roger can bypass these with the mine-avoidance goggles. The gate to the structure can be opened using the Personal Time Disruptor that Quirk sells. The rest of the planet is currently unfinished.
 
 ## Sector 27: Planet Ren
-
-### Description: 
-
-Planet Ren's main attraction is billed as the Galaxy's Largest Kidney Stone. 
-
-### Info (contains spoilers):
 
 Planet Ren is home to an unscrupulous planet-side attraction known as Honest Stone. Roger may purchase a ticket to visit what's claimed to be "The Galaxy's Largest Kidney Stone" for 6 buckazoids. Using the teleporter without buying a ticket ends in death. If Roger buys a ticket, the teleporter can be used freely, even after leaving and returning to the planet. 
 
@@ -18,13 +12,11 @@ If Roger uses the teleporter (and lives) his ship will be impounded. There are t
 
 2) Give the booth alien the glowing gem. Normally this would soft lock the game as the player would be unable to get enough money to buy required items at World O Wonders, but there is an [Easter egg](https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Easter-Eggs) that provides a solution to Rogers financial situation.
 
+There is a new arcade cabinet that can be played near the tourist attraction.
+
 ## Sector 70: Quirk's Bar
 
 ### Description: 
-
-Quirk is a legally-distinct original character. Any resemblance to other characters is merely coincidental.  
-
-### Info (contains spoilers):
 
 All purchases made at Quirk's will initially go on your bar tab. If Roger leaves without paying Quirk will send his goons after Roger. This means he will be attacked in the aluminum mallard by short range fighter ships (like at the end of the regular game). This happens immediately upon leaving Quarks and will continue when taking off from other planets as well until the tab is paid off.
 
