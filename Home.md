@@ -25,20 +25,20 @@ This is a draft version: Pet art, style variations and commands are likely to ch
 
 ### AstroChicken Fighting
 
-<img src="pics/holofights.png"  width="600" alt="Quirk's Holo-fights. Like a cock-fight, but with astrochickens.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/holofights.png"  width="600" alt="Quirk's Holo-fights. Like a cock-fight, but with astrochickens.">
 
 At "Quirk's Bar" there is a backroom for Holo-fights. Players can place bets on the outcome, but the room is still feature incomplete. 
 
 
 ### Decoder Ring
 
-<img src="pics/ring.png"  width="600" alt="Monolth Burger Decoder ring changes.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/ring.png"  width="600" alt="Monolth Burger Decoder ring changes.">
 
 The Monolth Buger Decoder ring is now a fully functional ceasar cipher. Rotating the dial on the ring changes the letter offset on the ring. It also shows the standard english letters on the AstroChicken videogame screen - however scrambled they might be. The cipher function can be used on any screen.
 
 ### VaporCalc
 
-<img src="pics/VaporCalc.png"  width="600" alt="VaporCalc in action.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/VaporCalc.png"  width="600" alt="VaporCalc in action.">
 
 The VaporCalc is now fully functional.
 
@@ -48,7 +48,7 @@ This new inventory item can temporarily freeze a copy of Roger in time, this wil
 
 ### Mine-Avoidance Goggles
 
-<img src="pics/goggles.png"  width="600" alt="The alien salesman Fester pitches the goggles to the player.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/goggles.png"  width="600" alt="The alien salesman Fester pitches the goggles to the player.">
 
 Fester now sells an additional item.
 
@@ -56,8 +56,8 @@ Fester now sells an additional item.
 
 Three new locataions are now able to be visited using the aluminum mallard. 
 
-<img src="pics/23.png"  width="600" alt="AquaVelveeta seen for the first time.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/23.png"  width="600" alt="AquaVelveeta seen for the first time.">
 
-<img src="pics/27.png"  width="600" alt="Planet REN.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/27.png"  width="600" alt="Planet REN.">
 
-<img src="pics/70.png"  width="600" alt="Quark's Bar."> 
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/70.png"  width="600" alt="Quark's Bar.">
