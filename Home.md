@@ -10,7 +10,7 @@ Work in Progress: On planet Ren there is a new game that can be played.
 
 ### Virtual Pet
 
-<img src="pics/pet.png"  width="600" alt="The Virtual Pet next to Roger.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/pet.png"  width="600" alt="The Virtual Pet next to Roger.">
 
 Work in Progress: The player starts with a new "Pet" inventory item (for now). Once activated, it follows Roger around and has some very basic AI behaviors.
 
