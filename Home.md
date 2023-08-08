@@ -1,3 +1,63 @@
-Welcome to the SQ3-TUCR-EPP wiki!
+SQ3-TUCR-EPP wiki
 
-Warning: Most pages contain spoilers and the wiki needs to be reorganized.
+Warning: Most pages contain spoilers.
+
+## New features
+
+### Second Arcade Cabinet
+
+Work in Progress: On planet Ren there is a new game that can be played.
+
+### Virtual Pet
+
+<img src="pics/pet.png"  width="600" alt="The Virtual Pet next to Roger.">
+
+Work in Progress: The player starts with a new "Pet" inventory item (for now). Once activated, it follows Roger around and has some very basic AI behaviors.
+
+Use INIT PET or PET ON to initialize and name it. The name can be any word that is not already in the SQ3 vocab (words already recognized by the SCI0 parser are invalid as pet names).
+
+Pet can be turned off and on as desired. Typing the pet's name brings up command options such as FOLLOW, STAY and MORPH. 
+
+'Morph' will cycle through the three different pet styles (see insert image above). The inital style is chosen randomly at the start of a new game, so use morph to select your preference.
+
+This is a draft version: Pet art, style variations and commands are likely to change. The pet may show up in inappropriate screens or out of scale until it's been fully debugged. 
+
+
+### AstroChicken Fighting
+
+<img src="pics/holofights.png"  width="600" alt="Quirk's Holo-fights. Like a cock-fight, but with astrochickens.">
+
+At "Quirk's Bar" there is a backroom for Holo-fights. Players can place bets on the outcome, but the room is still feature incomplete. 
+
+
+### Decoder Ring
+
+<img src="pics/ring.png"  width="600" alt="Monolth Burger Decoder ring changes.">
+
+The Monolth Buger Decoder ring is now a fully functional ceasar cipher. Rotating the dial on the ring changes the letter offset on the ring. It also shows the standard english letters on the AstroChicken videogame screen - however scrambled they might be. The cipher function can be used on any screen.
+
+### VaporCalc
+
+<img src="pics/VaporCalc.png"  width="600" alt="VaporCalc in action.">
+
+The VaporCalc is now fully functional.
+
+### Personal Time Disruptor
+
+This new inventory item can temporarily freeze a copy of Roger in time, this will be used for some future puzzles and can also <a href="https://www.youtube.com/watch?v=czkSgwzEfqA">cheat death</a>. This item has not been fully tested against all deaths yet.
+
+### Mine-Avoidance Goggles
+
+<img src="pics/goggles.png"  width="600" alt="The alien salesman Fester pitches the goggles to the player.">
+
+Fester now sells an additional item.
+
+### New Planets
+
+Three new locataions are now able to be visited using the aluminum mallard. 
+
+<img src="pics/23.png"  width="600" alt="AquaVelveeta seen for the first time.">
+
+<img src="pics/27.png"  width="600" alt="Planet REN.">
+
+<img src="pics/70.png"  width="600" alt="Quark's Bar."> 
