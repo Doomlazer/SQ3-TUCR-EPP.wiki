@@ -61,3 +61,59 @@ Three new locataions are now able to be visited using the aluminum mallard.
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/27.png"  width="600" alt="Planet REN.">
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/70.png"  width="600" alt="Quark's Bar.">
+
+## Recent Changes
+
+### July 2023
+
+Quirk's Bar fixes and improvements.
+
+Added draft version of a new arcade cabinet on Ren.
+
+Patch is now ScummVM only due to heap limitations :( 
+
+Added draft version of Virtual Pet.
+
+### May 2023
+
+Added Goggles inventory item.
+
+### April 2023
+
+Players may now place wagers on the astrochicken fights at Quirk's bar.
+
+A new room was started on Aquavelvetta. The gate requires Roger to be in two places at once to open.
+
+Easter Egg <a href="https://www.youtube.com/watch?v=ZASZ0iqXUAc">ending dialogue</a>.
+
+### Febuary 2023
+
+Added partially complete astrochicken fights at Quirk's bar.
+
+Renamed Quark's to Quirk's for legal reasons.
+
+### December 2022 
+
+Monolith Burger Decoder Ring is now a functional Ceasar Cipher.
+
+### October 2022
+
+Dabo working, but rough around the edges. 
+
+Quark's is about 75% complete.
+
+Personal Time Disruptor bug fixes, but still mostly untested.
+
+### July 2022
+
+Planet Ren (sector 27) is mostly done.
+
+Quark's Bar can be visited but it's in very unfinished state.
+
+Fixed a bug where "scanning sector %d" never goes away if the play clicks scan too quickly.
+
+Personal Time Disruptor added.
+
+### May 2022 
+
+Sector27 is now Planet Ren and more than half implemented.
