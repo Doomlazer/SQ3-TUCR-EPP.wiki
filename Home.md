@@ -64,6 +64,14 @@ Three new locataions are now able to be visited using the aluminum mallard.
 
 ## Recent Changes
 
+### August 2023
+
+Goggle vision hack implemented.
+
+VaporCalc is now fully functional.
+
+Started Space Mall location.
+
 ### July 2023
 
 Quirk's Bar fixes and improvements.
