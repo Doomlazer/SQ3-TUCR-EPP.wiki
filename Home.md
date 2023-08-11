@@ -52,9 +52,13 @@ This new inventory item can temporarily freeze a copy of Roger in time, this wil
 
 Fester now sells an additional item.
 
+### Helios Bank
+
+Open a new banking account at the Automatic Teller Machine in the Space Mall.
+
 ### New Planets
 
-Three new locataions are now able to be visited using the aluminum mallard. 
+Four new locataions are now able to be visited using the aluminum mallard. 
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/23.png"  width="600" alt="AquaVelveeta seen for the first time.">
 
@@ -65,6 +69,8 @@ Three new locataions are now able to be visited using the aluminum mallard.
 ## Recent Changes
 
 ### August 2023
+
+ATM is available for withdrawals and deposits.
 
 Goggle vision hack implemented.
 
