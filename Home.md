@@ -56,7 +56,7 @@ Fester now sells an additional item.
 
 Open a new banking account at the Automatic Teller Machine in the Space Mall.
 
-### New Planets
+### New Locations
 
 Four new locataions are now able to be visited using the aluminum mallard. 
 
