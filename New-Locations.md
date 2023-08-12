@@ -30,4 +30,4 @@ In the Holo-fights room, Roger can wager on the outcome of the 24/7 Astrochicken
 
 ## Sector 86: Space Mall (tentatively titled)
 
-Under construction. Several new stores, including a shop to purchase a virtual pet.
+Under construction. Several new stores, including a shop to purchase a virtual pet. The Automatic Tellar Machine allows for depositing and withdrawaling buckazoids, as well as gambling on the stock market.
