@@ -54,7 +54,9 @@ Fester now sells an additional item.
 
 ### Helios Bank
 
-Open a new banking account at the Automatic Teller Machine in the Space Mall.
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/atm.png"  width="600" alt="The ATM interface.">
+
+Opening a banking account at the Automatic Teller Machine in the Space Mall allows for deposits, withdrawals and stock trading. 
 
 ### New Locations
 
