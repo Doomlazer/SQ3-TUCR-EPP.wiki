@@ -68,11 +68,13 @@ Four new locataions are now able to be visited using the aluminum mallard.
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/70.png"  width="600" alt="Quark's Bar.">
 
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/86.png"  width="600" alt="Space Mall.">
+
 ## Recent Changes
 
 ### August 2023
 
-ATM is available for withdrawals and deposits.
+ATM is available for withdrawals, deposits and stock trading.
 
 Goggle vision hack implemented.
 
