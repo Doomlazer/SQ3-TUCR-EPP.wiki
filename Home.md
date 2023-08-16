@@ -56,7 +56,7 @@ Fester now sells an additional item.
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/atm.png"  width="600" alt="The ATM interface.">
 
-Opening a banking account at the Automatic Teller Machine in the Space Mall allows for deposits, withdrawals and <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Stock-Trading"stock trading</a>. 
+Opening a banking account at the Automatic Teller Machine in the Space Mall allows for deposits, withdrawals and <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Stock-Trading">stock trading</a>. 
 
 ### New Locations
 
