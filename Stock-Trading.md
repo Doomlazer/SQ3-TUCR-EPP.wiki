@@ -4,7 +4,7 @@ Start by creating an account at the Helios Bank ATM in the Space Mall next to th
 
 Deposit buckazoids into your account to purchase stocks through the 'trade' option on the ATM. Cash out stocks by selling them and then withdrawing from your account. Currently no interest is paid on the bank balance.
 
-The stock simulation is updated once each real-time minute while the game is running. The algorithm is fairly basic and entirely random, though several in-game events can have a one time effect on a particular stock's price (not yet implemented). 
+The stock simulation is updated once each real-time minute while the game is running. The algorithm is fairly basic and entirely random, though several in-game events can have a one time effect on a particular stock's price (not yet implemented). While each of the six stocks has a different starting value, they are all treated equally by the random price fluctuation algorithm. 
 
 To get a sense of what to expect from the algorithm, here are three different simulations of the in-game stock prices over a 3 hour timespan:
 
