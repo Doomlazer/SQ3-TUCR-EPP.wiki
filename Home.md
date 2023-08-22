@@ -12,7 +12,7 @@ Work in Progress: On planet Ren there is a new game that can be played.
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/pet.png"  width="600" alt="The Virtual Pet next to Roger.">
 
-Work in Progress: The player starts with a new "Pet" inventory item (for now). Once activated, it follows Roger around and has some very basic AI behaviors.
+Work in Progress: Buy the Virtual Pet at the pet sore in the space mall for 85 buckazoids. Once activated, it follows Roger around and has some very basic AI behaviors.
 
 Use INIT PET or PET ON to initialize and name it. The name can be any word that is not already in the SQ3 vocab (words already recognized by the SCI0 parser are invalid as pet names).
 
@@ -20,7 +20,7 @@ Pet can be turned off and on as desired. Typing the pet's name brings up command
 
 'Morph' will cycle through the three different pet styles (see insert image above). The inital style is chosen randomly at the start of a new game, so use morph to select your preference.
 
-This is a draft version: Pet art, style variations and commands are likely to change. The pet may show up in inappropriate screens or out of scale until it's been fully debugged. 
+This is a draft version: The pet may show up in inappropriate screens or out of scale until it's been fully debugged. 
 
 
 ### AstroChicken Fighting
