@@ -6,7 +6,7 @@ Warning: Most pages contain spoilers.
 
 ### Second Arcade Cabinet
 
-Work in Progress: On planet Ren there is a new game that can be played.
+Work in Progress: On planet Ren there is a new arcade machine that can be played.
 
 ### Virtual Pet
 
