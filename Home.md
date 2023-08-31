@@ -74,6 +74,8 @@ Four new locataions are now able to be visited using the aluminum mallard.
 
 ### August 2023
 
+Added eSlab electronic document reader
+
 ATM is available for withdrawals, deposits and stock trading.
 
 Goggle vision hack implemented.
