@@ -31,21 +31,21 @@ This list will continue to expand over time. This section contains SPOILERS!
 
 ### 301.txt  
 
-Title: The eSlab help file<br>
-In-game author: Gypazoid Novelty Corp<br>
-Real-world author: DL
-Acquired from: purchasing eSlab
+**Title:** The eSlab help file<br>
+**In-game author:** Gypazoid Novelty Corp<br>
+**Real-world author:** DL<br>
+**Acquired from:** purchasing eSlab<br>
 
 ### 302.txt  
 
-Title: Virtual Pet Instruction Manual 
-In-game author: N/A
-Real-world author: DL
-Acquired from: purchasing Virtual Pet
+**Title:** Virtual Pet Instruction Manual<br>
+**In-game author:** N/A<br>
+**Real-world author:** DL<br>
+**Acquired from:** purchasing Virtual Pet<br>
 
 ### 303.txt  
 
-Title: Quirk on Quirk: An Autobiography
-In-game author: Quirk, Son of Keldork
-Real-world author: DL
-Acquired from: Quirk 
+**Title:** Quirk on Quirk: An Autobiography<br>
+**In-game author:** Quirk, Son of Keldork<br>
+**Real-world author:** DL<br>
+**Acquired from:** Quirk<br>
