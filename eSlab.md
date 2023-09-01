@@ -31,10 +31,10 @@ This list will continue to expand over time. This section contains SPOILERS!
 
 ### 301.txt  
 
-> Title: The eSlab help file
-> In-game author: Gypazoid Novelty Corp
-> Real-world author: DL
-> Acquired from: purchasing eSlab
+Title: The eSlab help file<br>
+In-game author: Gypazoid Novelty Corp<br>
+Real-world author: DL
+Acquired from: purchasing eSlab
 
 ### 302.txt  
 
