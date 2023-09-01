@@ -58,6 +58,12 @@ Fester now sells an additional item.
 
 Opening a banking account at the Automatic Teller Machine in the Space Mall allows for deposits, withdrawals and <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Stock-Trading">stock trading</a>. 
 
+### eSlab Document Reader
+
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/eSlab.png"  width="600" alt="The eSlab interface.">
+
+The eSlab electron document reader is a new inventory item. It allows roger to read manuals, books and other material synced with his device. Spoiler alert: <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab">current list of available books</a>. 
+
 ### New Locations
 
 Four new locataions are now able to be visited using the aluminum mallard. 
