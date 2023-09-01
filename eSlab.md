@@ -1,0 +1,51 @@
+# eSlab Document Reader
+
+The eSlab is a new inventory item that allows Roger to read various manuals, books and other materials. Each book is stored in a separate xxx.txt patch file and allows for potentially hundreds of pages in each document. 
+
+The eSlab can currently only be acquired through debug commands! This will change as soon as the eBookstore is added to the space mall.
+
+Documents are wirelessly synced in-game at various locations or purchased at a bookstore (coming soon). The eSlab can hold a maximum of 12 documents at a time, but documents can be delete to free up space. 
+
+The last page read of each document is stored so that Roger can easily switch between documents without losing his place. The device is available to be used on most screens while roger is not actively running some other script or action.
+
+## eSlab Book Format
+
+Each book is a separate patch file between 301.txt and 399.txt. The format is as follows:
+
+Line 0: The title of the document.
+
+Line 1: The document author.
+
+Line 2: A brief description of the document.
+
+Line 3: The first page of document. Each page is a separate string. The page is formatted into paragraphs using newline '\n' and tab '\n' commands within the string.
+
+....
+
+Final line: The end of document is signified by adding the text 'ENDOFDOC' without quotes after the final line of the patch file.
+
+
+## List of books available in-game
+
+This list will continue to expand over time. This section contains SPOILERS!
+
+### 301.txt  
+
+Title: The eSlab help file
+In-game author: Gypazoid Novelty Corp
+Real-world author: DL
+Acquired from: purchasing eSlab
+
+### 302.txt  
+
+Title: Virtual Pet Instruction Manual 
+In-game author: N/A
+Real-world author: DL
+Acquired from: purchasing Virtual Pet
+
+### 303.txt  
+
+Title: Quirk on Quirk: An Autobiography
+In-game author: Quirk, Son of Keldork
+Real-world author: DL
+Acquired from: Quirk 
