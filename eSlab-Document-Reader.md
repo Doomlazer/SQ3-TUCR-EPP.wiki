@@ -1,6 +1,4 @@
-# eSlab Document Reader
-
-The eSlab is a new inventory item that allows Roger to read various manuals, books and other materials. Each book is stored in a separate xxx.txt patch file and allows for potentially hundreds of pages in each document. 
+The eSlab is a new inventory item that allows Roger to read various manuals, books and other materials. Each book is stored in a separate text.xxx patch file and allows for potentially hundreds of pages in each document. 
 
 **The eSlab can currently only be acquired through debug commands! This will change as soon as the eBookstore is added to the space mall.**
 
