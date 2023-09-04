@@ -1,4 +1,4 @@
-The eSlab Document creator and editor is a web application hosted on GitHub that eases the creation of in-game documents. After struggling with formatting issues creating documents manually through SCICompanion I felt it would be easier to invest some time writing a program that gives real-time feedback on the string for matting. Besides, it's always fun to program in something besides SierraScript for a change!
+The eSlab document creator/editor is a web application hosted on GitHub that eases the creation of in-game documents. After struggling with formatting issues creating documents manually through SCICompanion I felt it would be easier to invest some time writing a program that gives real-time feedback on the string for matting. Besides, it's always fun to program in something besides SierraScript for a change!
 
 The editor is available <a href="https://doomlazer.github.io/SQ3-TUCR-EPP/">here</a>.
 
