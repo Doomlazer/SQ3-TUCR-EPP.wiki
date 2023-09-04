@@ -8,7 +8,9 @@ The last page read of each document is stored so that Roger can easily switch be
 
 ## eSlab Book Format
 
-A web-based <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab-Editor">eSlab editor</a> was made to facilitate the creation of new documents, but the underlying structure uses individual text patch files. The format is as follows:
+A web-based <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab-Editor">eSlab editor</a> was made to facilitate the creation of new documents, but the underlying structure uses individual text patch files and can be created either in the editor or directly within SCICompanion SCI0 text resources if desired.
+
+The format is as follows:
 
 Line 0: The title of the document.
 
