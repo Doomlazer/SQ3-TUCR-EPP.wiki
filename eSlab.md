@@ -31,17 +31,17 @@ This list will continue to expand over time. This section contains SPOILERS!
 
 ### 301.txt  
 
-**Title:** The eSlab help file<br>
-**In-game author:** Gypazoid Novelty Corp<br>
+**Title:** Virtual Pet Owners Manual<br>
+**In-game author:** Gippazoid Novelty Company<br>
 **Real-world author:** DL<br>
-**Acquired from:** purchasing eSlab<br>
+**Acquired from:** purchasing Virtual Pet<br>
 
 ### 302.txt  
 
-**Title:** Virtual Pet Instruction Manual<br>
-**In-game author:** N/A<br>
+**Title:** The eSlab help file<br>
+**In-game author:** By eSlab Corp.<br>
 **Real-world author:** DL<br>
-**Acquired from:** purchasing Virtual Pet<br>
+**Acquired from:** purchasing eSlab<br>
 
 ### 303.txt  
 
