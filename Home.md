@@ -62,9 +62,9 @@ Opening a banking account at the Automatic Teller Machine in the Space Mall allo
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/eSlab.png"  width="600" alt="The eSlab interface.">
 
-The eSlab electronic document reader is a new inventory item. It allows roger to read manuals, books and other material synced with his device. In order to ease the creation of eSlab content I've created a <a href="https://doomlazer.github.io/SQ3-TUCR-EPP/">on-line editor</a> or just have a look at the <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab">current list of available books</a>.
+The eSlab electronic document reader is a new inventory item. It allows roger to read manuals, books and other material synced with his device. Have a look at the <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab">current list of available books</a>.
 
-Note: The eSlab book format was designed to allow for 100+ in-game documents each with hundreds of potential pages. While I will be adding many documents as the mod progresses, I'm open to adding user created documents to the mod as well. Typically these books would be available through the eBook Store at the Space Mall and should be generally Sierra universe lore friendly. Email DL@thespr3.com if you want to contribute some fan fiction.
+Note: The eSlab book format was designed to allow for 100+ in-game documents each with hundreds of potential pages. While I will be adding many documents as the mod progresses, I'm open to adding user created documents to the mod as well. Typically these books would be available through the eBook Store at the Space Mall and should be generally Sierra universe lore friendly. In order to ease the creation of eSlab content I've made a <a href="https://doomlazer.github.io/SQ3-TUCR-EPP/">web-based editor</a>. Email DL@thespr3.com if you want to contribute some fan fiction.
 
 ### New Locations
 
