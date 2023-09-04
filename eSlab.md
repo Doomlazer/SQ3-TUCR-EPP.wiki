@@ -10,7 +10,7 @@ The last page read of each document is stored so that Roger can easily switch be
 
 ## eSlab Book Format
 
-Each book is a separate patch file between 301.txt and 399.txt. The format is as follows:
+A web-based <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab-Editor">eSlab editor</a> was made to facilitate the creation of new documents, but the underlying structure uses individual text patch files. The format is as follows:
 
 Line 0: The title of the document.
 
