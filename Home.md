@@ -36,28 +36,6 @@ At "Quirk's Bar" there is a backroom for Holo-fights. Players can place bets on 
 
 The Monolth Buger Decoder ring is now a fully functional ceasar cipher. Rotating the dial on the ring changes the letter offset on the ring. It also shows the standard english letters on the AstroChicken videogame screen - however scrambled they might be. The cipher function can be used on any screen.
 
-### VaporCalc
-
-<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/VaporCalc.png"  width="600" alt="VaporCalc in action.">
-
-The VaporCalc is now fully functional.
-
-### Personal Time Disruptor
-
-This new inventory item can temporarily freeze a copy of Roger in time, this will be used for some future puzzles and can also <a href="https://www.youtube.com/watch?v=czkSgwzEfqA">cheat death</a>. This item has not been fully tested against all deaths yet.
-
-### Mine-Avoidance Goggles
-
-<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/goggles.png"  width="600" alt="The alien salesman Fester pitches the goggles to the player.">
-
-Fester now sells an additional item.
-
-### Helios Bank
-
-<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/atm.png"  width="600" alt="The ATM interface.">
-
-Opening a banking account at the Automatic Teller Machine in the Space Mall allows for deposits, withdrawals and <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Stock-Trading">stock trading</a>. 
-
 ### eSlab Document Reader
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/eSlab.png"  width="600" alt="The eSlab interface.">
@@ -65,6 +43,18 @@ Opening a banking account at the Automatic Teller Machine in the Space Mall allo
 The eSlab electronic document reader is a new inventory item. It allows roger to read manuals, books and other material synced with his device. Have a look at the <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab">current list of available books</a>.
 
 Note: The eSlab book format was designed to allow for 100+ in-game documents each with hundreds of potential pages. While I will be adding many documents as the mod progresses, I'm open to adding user created fiction to the mod as well. Typically these books would be available through the eBook Store at the Space Mall and should be generally Sierra universe lore friendly. In order to ease the creation of eSlab content I've made a <a href="https://doomlazer.github.io/SQ3-TUCR-EPP/">web-based editor</a>. Email DL@thespr3.com if you want to contribute some fan fiction.
+
+### Helios Bank
+
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/atm.png"  width="600" alt="The ATM interface.">
+
+Opening a banking account at the Automatic Teller Machine in the Space Mall allows for deposits, withdrawals and <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Stock-Trading">stock trading</a>. 
+
+### Mine-Avoidance Goggles
+
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/goggles.png"  width="600" alt="The alien salesman Fester pitches the goggles to the player.">
+
+Fester now sells an additional item.
 
 ### New Locations
 
@@ -78,11 +68,25 @@ Four new locations are now able to be visited using the aluminum mallard.
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/86.png"  width="600" alt="Space Mall.">
 
+### Personal Time Disruptor
+
+This new inventory item can temporarily freeze a copy of Roger in time, this will be used for some future puzzles and can also <a href="https://www.youtube.com/watch?v=czkSgwzEfqA">cheat death</a>. This item has not been fully tested against all deaths yet.
+
+### VaporCalc
+
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/VaporCalc.png"  width="600" alt="VaporCalc in action.">
+
+The VaporCalc is now fully functional.
+
 ## Recent Changes
+
+### September 2023
+
+eSlab web-based document editor created.
 
 ### August 2023
 
-Added eSlab electronic document reader
+Added eSlab electronic document reader.
 
 ATM is available for withdrawals, deposits and stock trading.
 
