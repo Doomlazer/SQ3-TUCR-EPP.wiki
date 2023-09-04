@@ -38,7 +38,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 
 ### 302.txt  
 
-**Title:** The eSlab help file<br>
+**Title:** Welcome to your new eSlab reader<br>
 **In-game author:** By eSlab Corp.<br>
 **Real-world author:** DL<br>
 **Acquired from:** purchasing eSlab<br>
