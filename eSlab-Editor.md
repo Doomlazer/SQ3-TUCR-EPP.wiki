@@ -2,7 +2,7 @@ The eSlab Document creator and editor is a web application hosted on GitHub that
 
 The editor is available <a href="https://doomlazer.github.io/SQ3-TUCR-EPP/">here</a>.
 
-<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/eSlabEditor.png"  width="600" alt="The eSlab Editor interface.">
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/eSlab.png"  width="600" alt="The eSlab Editor interface.">
 
 The editor allows for setting the document title, author and description in addition to displaying the text formatting of each page. Each page is one contiguous string, as seen in the bottom portion of the image above. Formatting is achieved by adding '\t' and '\n' within the string to add indentations and newlines, just how it's done through SCICompanion. 
 
