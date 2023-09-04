@@ -16,7 +16,7 @@ Line 1: The document author.
 
 Line 2: A brief description of the document.
 
-Line 3: The first page of document. Each page is a separate string. The page is formatted into paragraphs using newline '\n' and tab '\n' commands within the string.
+Line 3: The first page of document. Each page is a separate string. The page is formatted into paragraphs using newline '\n' and tab '\t' commands within the string.
 
 ....
 
