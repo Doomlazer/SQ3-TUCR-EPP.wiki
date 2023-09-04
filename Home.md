@@ -4,25 +4,6 @@ Warning: Most pages contain spoilers.
 
 ## New features
 
-### Second Arcade Cabinet
-
-Work in Progress: On planet Ren there is a new arcade machine that can be played.
-
-### Virtual Pet
-
-<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/pet.png"  width="600" alt="The Virtual Pet next to Roger.">
-
-Work in Progress: Buy the Virtual Pet at the pet sore in the space mall for 85 buckazoids. Once activated, it follows Roger around and has some very basic AI behaviors.
-
-Use INIT PET or PET ON to initialize and name it. The name can be any word that is not already in the SQ3 vocab (words already recognized by the SCI0 parser are invalid as pet names).
-
-Pet can be turned off and on as desired. Typing the pet's name brings up command options such as FOLLOW, STAY and MORPH. 
-
-'Morph' will cycle through the three different pet styles (see insert image above). The inital style is chosen randomly at the start of a new game, so use morph to select your preference.
-
-This is a draft version: The pet may show up in inappropriate screens or out of scale until it's been fully debugged. 
-
-
 ### AstroChicken Fighting
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/holofights.png"  width="600" alt="Quirk's Holo-fights. Like a cock-fight, but with AstroChickens.">
@@ -72,11 +53,29 @@ Four new locations are now able to be visited using the aluminum mallard.
 
 This new inventory item can temporarily freeze a copy of Roger in time, this will be used for some future puzzles and can also <a href="https://www.youtube.com/watch?v=czkSgwzEfqA">cheat death</a>. This item has not been fully tested against all deaths yet.
 
+### Second Arcade Cabinet
+
+Work in Progress: On planet Ren there is a new arcade machine that can be played.
+
 ### VaporCalc
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/VaporCalc.png"  width="600" alt="VaporCalc in action.">
 
 The VaporCalc is now fully functional.
+
+### Virtual Pet
+
+<img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/pet.png"  width="600" alt="The Virtual Pet next to Roger.">
+
+Work in Progress: Buy the Virtual Pet at the pet sore in the space mall for 85 buckazoids. Once activated, it follows Roger around and has some very basic AI behaviors.
+
+Use INIT PET or PET ON to initialize and name it. The name can be any word that is not already in the SQ3 vocab (words already recognized by the SCI0 parser are invalid as pet names).
+
+Pet can be turned off and on as desired. Typing the pet's name brings up command options such as FOLLOW, STAY and MORPH. 
+
+'Morph' will cycle through the three different pet styles (see insert image above). The inital style is chosen randomly at the start of a new game, so use morph to select your preference.
+
+This is a draft version: The pet may show up in inappropriate screens or out of scale until it's been fully debugged. 
 
 ## Recent Changes
 
