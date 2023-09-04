@@ -1,6 +1,6 @@
-SQ3-TUCR-EPP wiki
+SQ3-TUCR-EPP Wiki
 
-Warning: Most pages contain spoilers.
+**Warning: Most pages contain spoilers.**
 
 ## New features
 
