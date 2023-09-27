@@ -29,23 +29,30 @@ Final line: The end of document is signified by adding the text 'ENDOFDOC' witho
 
 This list will continue to expand over time. This section contains SPOILERS!
 
-### 301.txt  
+### text.301  
 
 **Title:** Virtual Pet Owners Manual<br>
 **In-game author:** Gippazoid Novelty Company<br>
 **Real-world author:** DL<br>
 **Acquired from:** purchasing Virtual Pet<br>
 
-### 302.txt  
+### text.302  
 
 **Title:** Welcome to your new eSlab reader<br>
 **In-game author:** By eSlab Corp.<br>
 **Real-world author:** DL<br>
 **Acquired from:** purchasing eSlab<br>
 
-### 303.txt  
+### text.303  
 
 **Title:** Quirk on Quirk: An Autobiography<br>
 **In-game author:** Quirk, Son of Keldork<br>
 **Real-world author:** DL<br>
 **Acquired from:** Quirk<br>
+
+### text.304  
+
+**Title:** Guide to Xenon: A Cosmic Gem in the Galactic Hub<br>
+**In-game author:** Sandy Loam<br>
+**Real-world author:** ChatGPT<br>
+**Acquired from:** Not yet obtainable<br>
