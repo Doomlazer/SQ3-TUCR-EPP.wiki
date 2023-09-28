@@ -34,6 +34,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Title:** Virtual Pet Owners Manual<br>
 **In-game author:** Gippazoid Novelty Company<br>
 **Real-world author:** DL<br>
+**Description:** Owner manual<br>
 **Acquired from:** purchasing Virtual Pet<br>
 
 ### text.302  
@@ -41,6 +42,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Title:** Welcome to your new eSlab reader<br>
 **In-game author:** By eSlab Corp.<br>
 **Real-world author:** DL<br>
+**Description:** Owner manual<br>
 **Acquired from:** purchasing eSlab<br>
 
 ### text.303  
@@ -48,6 +50,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Title:** Quirk on Quirk: An Autobiography<br>
 **In-game author:** Quirk, Son of Keldork<br>
 **Real-world author:** DL<br>
+**Description:** Quirk recalls the intimate details of his life so far.<br>
 **Acquired from:** Quirk<br>
 
 ### text.304  
@@ -55,4 +58,13 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Title:** Guide to Xenon: A Cosmic Gem in the Galactic Hub<br>
 **In-game author:** Sandy Loam<br>
 **Real-world author:** ChatGPT<br>
+**Description:** Travel Guide<br>
+**Acquired from:** Not yet obtainable<br>
+
+### text.305  
+
+**Title:** The Phleebhut Times<br>
+**In-game author:** The Phleebhut Times, LLC.<br>
+**Real-world author:** ChatGPT<br>
+**Description:** Phleebhut's most popular, and only, newspaper - century edition<br>
 **Acquired from:** Not yet obtainable<br>
