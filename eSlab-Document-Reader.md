@@ -36,6 +36,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Real-world author:** DL<br>
 **Description:** Owner manual<br>
 **Acquired from:** purchasing Virtual Pet<br>
+**Price:** Free with purchase<br>
 
 ### text.302  
 
@@ -44,6 +45,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Real-world author:** DL<br>
 **Description:** Owner manual<br>
 **Acquired from:** purchasing eSlab<br>
+**Price:** Free<br>
 
 ### text.303  
 
@@ -52,6 +54,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Real-world author:** DL<br>
 **Description:** Quirk recalls the intimate details of his life so far.<br>
 **Acquired from:** Quirk<br>
+**Price:** TBD<br>
 
 ### text.304  
 
@@ -60,11 +63,22 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Real-world author:** ChatGPT<br>
 **Description:** Travel Guide<br>
 **Acquired from:** Not yet obtainable<br>
+**Price:** TBD<br>
 
-### text.305  
+### text.305
 
 **Title:** The Phleebhut Times<br>
 **In-game author:** The Phleebhut Times, LLC.<br>
-**Real-world author:** ChatGPT<br>
+**Real-world author:** ChatGPT (edited)<br>
 **Description:** Phleebhut's most popular, and only, newspaper - century edition<br>
 **Acquired from:** Not yet obtainable<br>
+**Price:** TBD<br>
+
+### text.306
+
+**Title:** 101 Binary Jokes<br>
+**In-game author:** Watta F. N. Gipp<br>
+**Real-world author:** ChatGPT (edited)<br>
+**Description:** A joke book produced by the Gippazoid Novelty Company<br>
+**Acquired from:** Not yet obtainable<br>
+**Price:** TBD<br>
