@@ -13,8 +13,8 @@ SCI0 text.xxx patch files can be imported from the users computer and new or edi
 Update: Buttons for Import Text, Export Text and Insert Page have been added. Import Text requires plain text files with the following header info to work properly: 
 
 `Document Title: [Your doc title]`<br>
-`Document Author: [Your doc author]`
-`Document Description: [Your doc description]`
+`Document Author: [Your doc author]`<br>
+`Document Description: [Your doc description]`<br>
 
 Export Text automatically added this header.
 
@@ -34,4 +34,4 @@ The easiest way to test an exported patch file is by doing the following:
 * Type 'EGO' for the item owner. This gives Roger the eSlab Inv. item.
 * Type 'USE READER' to use the eSlab.
 
-Text.302 is the default document that comes with the device, so replacing it is an easy way to view a document from the first room of the game. The final version should be renamed to a number under 400 not already used in <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab-Document-Reader#list-of-books-available-in-game">List of in-game books</a>.
+Text.302 is the default document that comes with the device, so replacing it is an easy way to view a document from the first room of the game. The final version should be renamed to a number under 400 not already used in the <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab-Document-Reader#list-of-books-available-in-game">list of in-game books</a>.
