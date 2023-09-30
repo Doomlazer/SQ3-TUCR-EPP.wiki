@@ -28,10 +28,10 @@ The easiest way to test an exported patch file is by doing the following:
 
 * Create a document using the editor and export the patch as text.302.
 * Copy the file into the patch folder replacing the existing text.302 file.
-* Start the game and type 'PUMP SHARK' to enable debugging.
-* Press CTRL-Y to activate the give item cheat.
-* Type item number 21 for the eSlab.
-* Type 'EGO' for the item owner. This gives Roger the eSlab Inv. item.
-* Type 'USE READER' to use the eSlab.
+* Start the game and type <b>PUMP SHARK</b> to enable debugging.
+* Press <b>CTRL-Y</b> to activate the 'Give Item' command.
+* Type item <b>21</b> for the eSlab.
+* Type <b>EGO</b> for the item owner. This gives Roger the eSlab Inv. item.
+* Type <b>USE READER</b> to use the eSlab.
 
 Text.302 is the default document that comes with the device, so replacing it is an easy way to view a document from the first room of the game. The final version should be renamed to a number under 400 not already used in the <a href="https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/eSlab-Document-Reader#list-of-books-available-in-game">list of in-game books</a>.
