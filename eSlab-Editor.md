@@ -30,7 +30,7 @@ The easiest way to test an exported patch file is by doing the following:
 * Copy the file into the patch folder replacing the existing text.302 file.
 * Start the game and type <b>PUMP SHARK</b> to enable debugging.
 * Press <b>CTRL-Y</b> to activate the 'Give Item' command.
-* Type item <b>21</b> for the eSlab.
+* Type <b>21</b> as the item number.
 * Type <b>EGO</b> for the item owner. This gives Roger the eSlab Inv. item.
 * Type <b>USE READER</b> to use the eSlab.
 
