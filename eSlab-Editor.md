@@ -12,7 +12,7 @@ SCI0 text.xxx patch files can be imported from the users computer and new or edi
 
 Update: Buttons for Import Text, Export Text and Insert Page have been added. Import Text requires plain text files with the following header info to work properly: 
 
-`Document Title: [Your doc title]`<br>
+`Document Title: [Your doc title]<br>Document Author: [Your doc author]<br>`Document Description: [Your doc description]`
 `Document Author: [Your doc author]`<br>
 `Document Description: [Your doc description]`<br>
 
