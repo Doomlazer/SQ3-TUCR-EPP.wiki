@@ -8,3 +8,5 @@ If Roger can talk to Quirk to be given a quest to recover his stolen property on
 After landing the ship, the player should notice a large warning sign about mines. These mines are invisible and can only be seen by getting too close (and dying) or by purchasing the Mine-avoidance googles from Worlds o Wonder.
 
 After bypassing the mines the player encounters a gate at the front entrance with two pad which activate when walked over. In order to open the gate, Roger must use the Personal Time Disruptor (obtained from Quirk), activate it while on one pad, then walk to the other.
+
+Planned: Read the MB manual (eSlab book text.007) to find out about the "Daventry cipher" which is used to secure a door beyond the gate. Outside the gate are displayed the current English/Galicode symbol key. Inside the gate is a coded message above a door. The code must be manually decoded by starting at the key and advancing one position on the codewheel to get the correct letter for each subsequent character in the message.
