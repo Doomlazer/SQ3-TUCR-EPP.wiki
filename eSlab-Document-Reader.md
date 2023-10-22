@@ -29,8 +29,9 @@ Final line: The end of document is signified by adding the text 'ENDOFDOC' witho
 
 This list will continue to expand over time. This section contains SPOILERS!
 
-### text.301  
+### Virtual Pet Owners Manual  
 
+**File Name:** text.301<br>
 **Title:** Virtual Pet Owners Manual<br>
 **In-game author:** Gippazoid Novelty Company<br>
 **Real-world author:** DL<br>
@@ -38,8 +39,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** purchasing Virtual Pet<br>
 **Price:** Free with purchase<br>
 
-### text.302  
+### Welcome to your new eSlab reader  
 
+**File Name:** text.302<br>
 **Title:** Welcome to your new eSlab reader<br>
 **In-game author:** By eSlab Corp.<br>
 **Real-world author:** DL<br>
@@ -47,8 +49,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** purchasing eSlab<br>
 **Price:** Free<br>
 
-### text.303  
+### Quirk on Quirk: An Autobiography  
 
+**File Name:** text.303<br>
 **Title:** Quirk on Quirk: An Autobiography<br>
 **In-game author:** Quirk, Son of Keldork<br>
 **Real-world author:** DL<br>
@@ -56,8 +59,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** Quirk<br>
 **Price:** TBD<br>
 
-### text.304  
+### Guide to Xenon: A Cosmic Gem in the Galactic Hub  
 
+**File Name:** text.304<br>
 **Title:** Guide to Xenon: A Cosmic Gem in the Galactic Hub<br>
 **In-game author:** Sandy Loam<br>
 **Real-world author:** ChatGPT<br>
@@ -65,8 +69,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
 
-### text.305
+### The Phleebhut Times
 
+**File Name:** text.305<br>
 **Title:** The Phleebhut Times<br>
 **In-game author:** The Phleebhut Times, LLC.<br>
 **Real-world author:** ChatGPT (edited)<br>
@@ -74,8 +79,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
 
-### text.306
+### 101 Binary Jokes
 
+**File Name:** text.306<br>
 **Title:** 101 Binary Jokes<br>
 **In-game author:** Watta F. N. Gipp<br>
 **Real-world author:** ChatGPT (edited)<br>
@@ -83,8 +89,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
 
-### text.307
+### MBDecoder Ring Instruction Manual
 
+**File Name:** text.307<br>
 **Title:** MBDecoder Ring Instruction Manual<br>
 **In-game author:** Watta F. N. Gipp<br>
 **Real-world author:** ChatGPT (edited)<br>
@@ -92,8 +99,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** Auto syncs with eSlab when finding decoder ring<br>
 **Price:** Free with purchase<br>
 
-### text.308
+### Cryptography for Janitors
 
+**File Name:** text.308<br>
 **Title:** Cryptography for Janitors<br>
 **In-game author:** Unknown Author/PhobosPhreak<br>
 **Real-world author:** DL<br>
@@ -101,8 +109,9 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
 
-### text.309
+### The Enigmatic Masquerade
 
+**File Name:** text.309<br>
 **Title:** The Enigmatic Masquerade<br>
 **In-game author:** Eleanor Mystere<br>
 **Real-world author:** ChatGPT<br>
