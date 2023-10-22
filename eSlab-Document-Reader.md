@@ -118,3 +118,13 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Description:** A Laura Bow Mystery <br>
 **Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
+
+### Old Adam and the Sea
+
+**File Name:** text.310<br>
+**Title:** Old Adam and the Sea<br>
+**In-game author:** Ernest Hawingway<br>
+**Real-world author:** ChatGPT<br>
+**Description:** An Environmental Adventure<br>
+**Acquired from:** Not yet obtainable<br>
+**Price:** TBD<br>
