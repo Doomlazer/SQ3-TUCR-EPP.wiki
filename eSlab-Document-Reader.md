@@ -89,7 +89,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Watta F. N. Gipp<br>
 **Real-world author:** ChatGPT (edited)<br>
 **Description:** Monolith Burger Decoder Ring Instruction Manual<br>
-**Acquired from:** Auto sync with eSlab when finding decoder ring<br>
+**Acquired from:** Auto syncs with eSlab when finding decoder ring<br>
 **Price:** Free with purchase<br>
 
 ### text.308
@@ -98,5 +98,5 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Unknown Author/PhobosPhreak<br>
 **Real-world author:** DL<br>
 **Description:** Cryptography reference.<br>
-**Acquired from:** purchase from eBook store<br>
+**Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
