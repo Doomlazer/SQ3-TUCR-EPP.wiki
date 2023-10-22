@@ -82,3 +82,21 @@ This list will continue to expand over time. This section contains SPOILERS!
 **Description:** A joke book produced by the Gippazoid Novelty Company<br>
 **Acquired from:** Not yet obtainable<br>
 **Price:** TBD<br>
+
+### text.307
+
+**Title:** MBDecoder Ring Instruction Manual<br>
+**In-game author:** Watta F. N. Gipp<br>
+**Real-world author:** ChatGPT (edited)<br>
+**Description:** Monolith Burger Decoder Ring Instruction Manual<br>
+**Acquired from:** Auto sync with eSlab when finding decoder ring<br>
+**Price:** Free with purchase<br>
+
+### text.308
+
+**Title:** Cryptography for Janitors<br>
+**In-game author:** Unknown Author/PhobosPhreak<br>
+**Real-world author:** DL<br>
+**Description:** Cryptography reference.<br>
+**Acquired from:** purchase from eBook store<br>
+**Price:** TBD<br>
