@@ -79,6 +79,12 @@ This is a draft version: The pet may show up in inappropriate screens or out of 
 
 ## Recent Changes
 
+### October 2023
+
+Aquavelvetta additions.
+
+eSlab store in mall started.
+
 ### September 2023
 
 eSlab web-based document editor created.
