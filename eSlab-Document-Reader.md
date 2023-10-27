@@ -66,7 +66,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Sandy Loam<br>
 **Real-world author:** ChatGPT<br>
 **Description:** Travel Guide<br>
-**Acquired from:** Not yet obtainable<br>
+**Acquired from:** eSlab store<br>
 **Price:** TBD<br>
 
 ### The Phleebhut Times
@@ -76,7 +76,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** The Phleebhut Times, LLC.<br>
 **Real-world author:** ChatGPT (edited)<br>
 **Description:** Phleebhut's most popular, and only, newspaper - century edition<br>
-**Acquired from:** Not yet obtainable<br>
+**Acquired from:** eSlab store<br>
 **Price:** TBD<br>
 
 ### 101 Binary Jokes
@@ -86,7 +86,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Watta F. N. Gipp<br>
 **Real-world author:** ChatGPT (edited)<br>
 **Description:** A joke book produced by the Gippazoid Novelty Company<br>
-**Acquired from:** Not yet obtainable<br>
+**Acquired from:** eSlab store<br>
 **Price:** TBD<br>
 
 ### MBDecoder Ring Instruction Manual
@@ -106,7 +106,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Unknown Author/PhobosPhreak<br>
 **Real-world author:** DL<br>
 **Description:** Cryptography reference.<br>
-**Acquired from:** Not yet obtainable<br>
+**Acquired from:** eSlab store<br>
 **Price:** TBD<br>
 
 ### The Enigmatic Masquerade
@@ -116,7 +116,7 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Eleanor Mystere<br>
 **Real-world author:** ChatGPT<br>
 **Description:** A Laura Bow Mystery <br>
-**Acquired from:** Not yet obtainable<br>
+**Acquired from:** eSlab store<br>
 **Price:** TBD<br>
 
 ### Old Adam and the Sea
@@ -126,5 +126,25 @@ This list will continue to expand over time. This section contains SPOILERS!
 **In-game author:** Ernest Hawingway<br>
 **Real-world author:** ChatGPT<br>
 **Description:** An Environmental Adventure<br>
-**Acquired from:** Not yet obtainable<br>
+**Acquired from:** eSlab store<br>
+**Price:** TBD<br>
+
+### Hackers (1995) Movie Script
+
+**File Name:** text.311<br>
+**Title:** Hackers (1995) Movie Script<br>
+**In-game author:** Rafael Moreu<br>
+**Real-world author:** Rafael Moreu<br>
+**Description:** The Hackers (1995) movie script.<br>
+**Acquired from:** eSlab store<br>
+**Price:** TBD<br>
+
+### Rosella's Quest 2: Yet Another Unicorn
+
+**File Name:** text.312<br>
+**Title:** Rosella's Quest 2: Yet Another Unicorn<br>
+**In-game author:** Berta Milliams<br>
+**Real-world author:** ChatGPT<br>
+**Description:** Another wacky adventure of Daventry's favorite princess.<br>
+**Acquired from:** NeSlab store<br>
 **Price:** TBD<br>
