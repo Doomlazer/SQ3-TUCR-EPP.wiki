@@ -1,6 +1,6 @@
 ## Sector 23: Aquavelvetta
 
-Aquavelvetta is a privately owned planet. There is a structure surrounded by invisible mines. Roger can bypass these with the mine-avoidance goggles. The gate to the structure can be opened using the Personal Time Disruptor that Quirk sells. The rest of the planet is currently unfinished.
+Aquavelvetta is a privately owned planet. There is a structure surrounded by invisible mines. Roger can bypass these with the mine-avoidance goggles. The gate to the structure can be opened using the Personal Time Disruptor that Quirk sells. The security door past the gate requires using the decoder ring and manually solving an additional step to determine the correct password to enter on the keypad. The clones will give you a package to deliver and will provide additional "Quests" as the game is developed.
 
 ## Sector 27: Planet Ren
 
@@ -26,8 +26,8 @@ If Roger gets too far away from the activation site (changes screens) the PTD ef
 
 Roger can play Dapo in the left half of Quirks. The lights 1-16 on the Dapo wheel correspond roughly to a clock face with 16 near the top middle and 1 being the dark blue (navy) square directly to its right. The game is entirely random, except for an [Easter egg](https://github.com/Doomlazer/SQ3-TUCR-EPP/wiki/Easter-Eggs)
 
-In the Holo-fights room, Roger can wager on the outcome of the 24/7 Astrochicken fights.  
+In the Holo-fights room, Roger can wager on the outcome of the 24/7 Astrochicken fights.
 
 ## Sector 86: Space Mall (tentatively titled)
 
-Under construction. Several new stores, including a shop to purchase a virtual pet. The Automatic Tellar Machine allows for depositing and withdrawaling buckazoids, as well as gambling on the stock market.
+Under construction. Several new stores, including a shop to purchase a virtual pet. The Automatic Teller Machine allows for deposit and withdrawal of buckazoids, as well as gambling on the stock market.
