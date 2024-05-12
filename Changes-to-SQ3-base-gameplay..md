@@ -25,3 +25,7 @@ A new Pet inventory item is available that, once named will follow the player ar
 ## Gambling
 
 Normally Roger can only get buckazoids by selling the Gem or searching the Aluminum Mallard seat to find 7 coins. Now there are several gambling options available at Quirk's bar to earn more money.
+
+## ScummSoft Headquarters
+
+Killing Elmo skips the Arena robot fight.
