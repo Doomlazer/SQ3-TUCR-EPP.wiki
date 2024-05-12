@@ -79,6 +79,10 @@ This is a draft version: The pet may show up in inappropriate screens or out of 
 
 ## Recent Changes
 
+### May 2024
+
+Some Aquavelvetta progress.
+
 ### February 2024
 
 The Black Hole traversal.
