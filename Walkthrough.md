@@ -3,6 +3,8 @@
 
 If Roger can talk to Quirk to be given a quest to recover his stolen property on Aquavelvetta. He will sell him the PTD that is needed to open the front gate. If Roger returns the package from Aquavelvetta to quirk, the bar will no longer be accessible.
 
+Dying at had of the Sequel Police while the Time Disrupter is active allows the cop's captive audience to escape [+ 50 to score.]
+
 # Aquavelvetta
 
 After landing the ship, the player should notice a large warning sign about mines. These mines are invisible and can only be seen by getting too close (and dying) or by purchasing the Mine-avoidance googles from Worlds o Wonder.
