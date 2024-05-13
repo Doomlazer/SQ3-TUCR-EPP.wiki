@@ -4,7 +4,9 @@ Using the teleportation gates 50 times (25 round trips) will accidentally telepo
 
 ## Quark's Bar
 
-If the player has traded the glowing gem to get the space ship out of impound on Ren, then bets their last Buckazoid on Dabo, they will always win a jackpot (999 times the bet), which gives Roger plenty of money for world o wonder. Winning this way also shows a short cutscene that wouldn't normally be seen.
+If the player has traded the glowing gem to get the space ship out of impound on Ren, then bets their last Buckazoid on Dabo, they will always win a jackpot (999 times the bet), which gives Roger plenty of money for world o wonder. Winning this way also shows a short, unique cutscene.
+
+Dying at had of the Sequel Police while the Time Disrupter is active allows the cop's captive to escape [+ 50 to score.]
 
 ## Evil Ken
 
