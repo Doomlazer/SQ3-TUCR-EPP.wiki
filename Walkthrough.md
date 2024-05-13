@@ -13,4 +13,4 @@ After bypassing the mines the player encounters a gate at the front entrance wit
 
 Partially completed: Read the MB ring manual (eSlab book text.007) to find out about the "Daventry cipher" which is used to secure a door beyond the gate. Outside the gate are displayed the current English/Galicode symbol key (which change every time the planet is visited). Inside the gate is a coded message above a door. The code must be manually decoded by starting at the value marked on the gate and advancing one position on the code wheel to get the correct letter for each subsequent character in the message.
 
-Entering the correct password on the keypad opens the way to Vohual's teen clones, who will each provide several missions. So far the only mission is to deliver a suspicious package to Quirk.
+Entering the correct password on the keypad opens the way to Vohual's teen clones, who will each provide several missions. So far the only mission is to deliver a suspicious package to Quirk. Delivering the package to Elmo instead, then saving the Two Guys skips the Robot Arena battle.
