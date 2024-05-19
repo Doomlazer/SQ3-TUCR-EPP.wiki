@@ -8,14 +8,14 @@ SQ3-TUCR-EPP Wiki
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/holofights.png"  width="600" alt="Quirk's Holo-fights. Like a cock-fight, but with AstroChickens.">
 
-At "Quirk's Bar" there is a backroom for Holo-fights. Players can place bets on the outcome, but the room is still feature incomplete. 
+At "Quirk's Bar" there is a backroom for Holo-fights. Players can place bets on the outcome, but the room is still incomplete. 
 
 
 ### Decoder Ring
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/ring.png"  width="600" alt="Monolth Burger Decoder ring changes.">
 
-The Monolth Buger Decoder ring is now a fully functional ceasar cipher. Rotating the dial on the ring changes the letter offset on the ring. It also shows the standard english letters on the AstroChicken videogame screen - however scrambled they might be. The cipher function can be used on any screen.
+The Monolth Buger Decoder ring is now a fully functional ceasar cipher. Rotating the dial on the ring changes the letter offset. It also shows the standard english letters on the AstroChicken videogame screen - however scrambled they might be. The cipher function can be used on any screen.
 
 ### eSlab Document Reader
 
