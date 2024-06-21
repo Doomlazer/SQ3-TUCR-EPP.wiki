@@ -29,3 +29,7 @@ Normally Roger can only get buckazoids by selling the Gem or searching the Alumi
 ## ScummSoft Headquarters
 
 Killing Elmo skips the Arena robot fight.
+
+## Sierra Headquarters
+
+The wormhole is now traversable (after dropping off the Two Guys), and the Sierra office can be entered.
