@@ -81,7 +81,9 @@ This is a draft version: The pet may show up in inappropriate screens or out of 
 
 ### June 2024
 
-Mostly debugging existing features
+Mostly debugging existing features.
+
+Started SierraHQ build out.
 
 ### May 2024
 
