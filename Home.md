@@ -4,6 +4,8 @@ SQ3-TUCR-EPP Wiki
 
 ## New features
 
+Work in progress. Images or information below might be out of date.
+
 ### AstroChicken Fighting
 
 <img src="https://github.com/Doomlazer/SQ3-TUCR-EPP/blob/main/pics/holofights.png"  width="600" alt="Quirk's Holo-fights. Like a cock-fight, but with AstroChickens.">
